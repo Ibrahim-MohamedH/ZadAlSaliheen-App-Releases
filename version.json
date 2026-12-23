@@ -1,7 +1,7 @@
 {
-  "version": "v1.0.2",
-  "build": 3,
+  "version": "v1.0.3",
+  "build": 4,
   "size_mb": 47.8,
   "apk_url": "https://github.com/Ibrahim-MohamedH/ZadAlSaliheen-App-Releases/releases/latest/download/app-arm64-v8a-release.apk",
-  "notes": "إصلاح فحص التحديثات داخل التطبيق (دعم split-per-abi وتجاوز الكاش)، إضافة خط مجمع الملك فهد (KFGQPC Uthmanic Script HAFS) للمصحف الشريف، إعادة تصميم إطار أسماء السور، وتحسين محاذاة السطر الأخير."
+  "notes": "إصلاح علامة السكون/الصفر المستدير (إزالة الدائرة البيضاء)، تقليل الهوامش الجانبية في المصحف الشريف، وتحسين توازن الأسطر ونهاية الصفحات."
 }
